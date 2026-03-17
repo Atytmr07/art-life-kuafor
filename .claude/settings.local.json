@@ -1,0 +1,19 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python .agent/skills/ui-ux-pro-max/scripts/search.py \"beauty salon hair luxury dark minimalist editorial high-fashion\" --design-system -p \"Art Kuaför\" --persist)",
+      "Bash(where python:*)",
+      "Bash(where python3:*)",
+      "Bash(where py:*)",
+      "Bash(/c/Users/atytm/AppData/Local/Programs/Python/Launcher/py.exe .agent/skills/ui-ux-pro-max/scripts/search.py \"beauty salon hair luxury dark minimalist editorial high-fashion\" --design-system -p \"Art Kuaför\" --persist)",
+      "Bash(npx create-next-app@latest . --typescript --tailwind --eslint --app --src-dir --no-import-alias --turbopack)",
+      "Bash(mkdir -p /tmp/art-kuafor-init)",
+      "Read(//tmp/**)",
+      "Bash(npx create-next-app@latest art-kuafor --typescript --tailwind --eslint --app --src-dir --no-import-alias --turbopack)",
+      "Bash(cp -r /tmp/art-kuafor-init/* .)",
+      "Bash(cp /tmp/art-kuafor-init/.gitignore .)",
+      "Bash(cp /tmp/art-kuafor-init/.eslintrc.json .)",
+      "Bash(npx next:*)"
+    ]
+  }
+}
